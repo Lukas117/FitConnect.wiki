@@ -8,30 +8,39 @@ Our branching model provides a structured approach to managing code changes, pro
 
 Example:
 
-
+- Hot fix branch: `hotfix/urgent-fix`
 - Feature branches: `feature/user-authentication`
 - Bug fix branches: `bugfix/issue-123`
 - Development branch: `develop`
 - Main branch: `main`
 
-## Merge guidelines
+## Merge Guidelines
 
-We adhere to strict merge criteria, trigger merges at key development milestones, and protect critical branches to ensure stability and prevent unauthorized changes.
+We adhere to strict merge guidelines to ensure a smooth integration process and maintain a stable codebase. The following practices guide our approach to merging code changes:
 
-Example:
+- **Merge Criteria:**
+  - Passing Automated Tests: All automated tests, including unit tests, integration tests, and end-to-end tests, must pass successfully to validate the functionality and stability of the code changes.
+  - Adherence to Coding Standards: The code must comply with our established coding standards, promoting consistency and readability across the codebase.
+  - Code Review Approval: Each code change must undergo a thorough code review (detailed in the Code Integration Practices section below).
 
-- Merge Criteria: Passing automated tests and adherence to coding standards.
-- Merge Triggers: Completion of features, bug fixes, or significant development milestones.
-- Protected Branches: `main` and `production` branches are protected.
+- **Merge Triggers:**
+  - Completion of Features, Bug Fixes, or Milestones: Merges are triggered upon the completion of significant development milestones, features, or bug fixes. This ensures that changes are integrated into the codebase at logical points in the development process.
+
+- **Protected Branches:**
+  - Main and Production Branches: Critical branches such as `main` and `production` are protected to prevent unauthorized changes. This protection helps maintain the stability of the main codebase.
 
 ## Code Integration Practices
 
-Mandatory code reviews, standardized naming conventions, and comprehensive testing practices are integral to maintaining code quality and consistency.
+Our code integration practices are designed to ensure code quality and consistency throughout the development process. Key practices include:
 
-Example:
+- **Code Review:**
+  - All Changes Undergo Code Review: Before merging, each code change must undergo a thorough code review. This involves a peer reviewing the code to identify potential issues, provide feedback, and ensure compliance with established practices.
+  - Addressing Review Comments: The author is responsible for addressing any feedback received during the code review before the code is considered for merging.
+  - Approval from Reviewer: Explicit approval from the assigned reviewer is required before a code change can be merged.
+- **Naming Conventions:**
+  - Standardized Naming: Branches follow a standardized naming convention which is noted in the branching model and the code style page
 
-- Code Reviews: All changes must undergo a code review before merging.
-- Naming Conventions: Branches follow the format `type/description`, e.g., `feature/user-authentication`.
+   
 
 ## Testing Requirements
 
