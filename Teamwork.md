@@ -38,11 +38,11 @@ Introduce the team members and their roles. Include contact information for easy
 
 1. **Team Meetings:**
    - Regular team meetings will be held on every day of the week excluding the weekend and days with elective courses or other activities.
-   - [https://www.notion.so/Sprint-1-58a3b004368d44f190d03bd7df2367e3]
+   - [Notion Page with sprint planning](https://www.notion.so/Sprint-1-58a3b004368d44f190d03bd7df2367e3)
 
 2. **Communication Platform:**
-   - The team uses [Specify platform - e.g., Slack, Microsoft Teams] for daily communication.
-   - [Link to team communication guidelines]
+   - The team uses Microsoft Teams and WhatsApp
+
 
 ## Project Resources
 
@@ -57,15 +57,10 @@ Link important resources that the team uses regularly for project work.
 3. **Collaboration Tools:**
    - [Link to collaboration tools - e.g., Google Workspace, Microsoft 365]
 
-## Team Calendar
-
-Share a calendar that includes important deadlines, events, and meetings relevant to the team.
-
-- [Link to team calendar]
 
 ## Conclusion
 
-Thank you for taking the time to review our teamwork documentation. If you have any questions or need further assistance, please feel free to reach out to [Team Lead or Contact Person].
+Thank you for taking the time to review our teamwork documentation. If you have any questions or need further assistance, please feel free to reach out to Dos Santos.
 
 [Include any additional information or resources relevant to the team.]
 
