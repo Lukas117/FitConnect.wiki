@@ -24,7 +24,7 @@ Introduce the team members and their roles. Include contact information for easy
    - *Role:* Developer
    - *Email:* Ruij0036@hz.nl
 
-5. **Tomas Tomkevicius **
+5. **Tomas Tomkevicius**
    - *Role:* Developer
    - *Email:* tomk0002@hz.nl 
 
