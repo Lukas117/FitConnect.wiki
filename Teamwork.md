@@ -31,7 +31,7 @@ Introduce the team members and their roles. Include contact information for easy
 
 ## Team Goals and Objectives
 
-### bullying the one and only dos santes
+bullying the one and only dos santes
 
 ## Communication Channels
 
