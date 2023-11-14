@@ -2,7 +2,7 @@
 
 ## Team Overview
 
-Welcome to the teamwork documentation for [Your Team Name]. This document provides essential information and resources for effective collaboration within the team.
+Welcome to the teamwork documentation for DOSSANTOS.inc. This document provides essential information and resources for effective collaboration within the team.
 
 ## Team Members
 
