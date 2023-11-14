@@ -8,47 +8,37 @@ Welcome to the teamwork documentation for [Your Team Name]. This document provid
 
 Introduce the team members and their roles. Include contact information for easy communication.
 
-1. **[Team Member 1]**
-   - *Role:* [Role/Position]
-   - *Email:* [Email Address]
-   - *Phone:* [Phone Number]
-   - *Responsibilities:* [Brief description of responsibilities]
+1. **João Tomás Nunes Rocha Borges dos Santos**
+   - *Role:* Team coach
+   - *Email:* Nune0006@hz.nl 
 
-2. **[Team Member 2]**
-   - *Role:* [Role/Position]
-   - *Email:* [Email Address]
-   - *Phone:* [Phone Number]
-   - *Responsibilities:* [Brief description of responsibilities]
+2. **Clint R. Eschenhorst**
+   - *Role:* Onsite customer
+   - *Email:* esch0007@hz.nl 
 
-3. **[Team Member 3]**
-   - *Role:* [Role/Position]
-   - *Email:* [Email Address]
-   - *Phone:* [Phone Number]
-   - *Responsibilities:* [Brief description of responsibilities]
+3. **Lukáš Kollár**
+   - *Role:* Tracker
+   - *Email:* koll0006@hz.nl 
 
-4. **[Team Member 4]**
-   - *Role:* [Role/Position]
-   - *Email:* [Email Address]
-   - *Phone:* [Phone Number]
-   - *Responsibilities:* [Brief description of responsibilities]
+4. **Matthias de Ruijter**
+   - *Role:* Developer
+   - *Email:* Ruij0036@hz.nl
 
-5. **[Team Member 5]**
-   - *Role:* [Role/Position]
-   - *Email:* [Email Address]
-   - *Phone:* [Phone Number]
-   - *Responsibilities:* [Brief description of responsibilities]
+5. **Tomas Tomkevicius **
+   - *Role:* Developer
+   - *Email:* tomk0002@hz.nl 
+
 
 ## Team Goals and Objectives
 
-Outline the primary goals and objectives of the team. Define what the team is working towards and the desired outcomes.
+### bullying the one and only dos santes
 
 ## Communication Channels
 
-Specify the communication channels used by the team for both formal and informal communication.
 
 1. **Team Meetings:**
-   - Regular team meetings will be held on [Specify frequency and day].
-   - [Link to meeting agenda or notes]
+   - Regular team meetings will be held on every day of the week excluding the weekend and days with elective courses or other activities.
+   - [https://www.notion.so/Sprint-1-58a3b004368d44f190d03bd7df2367e3]
 
 2. **Communication Platform:**
    - The team uses [Specify platform - e.g., Slack, Microsoft Teams] for daily communication.
