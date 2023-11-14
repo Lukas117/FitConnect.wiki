@@ -44,19 +44,21 @@ Our code integration practices are designed to ensure code quality and consisten
 
 ## Testing Requirements
 
-We emphasize thorough testing, including unit tests, integration tests, and end-to-end tests, to validate the functionality and stability of merged code.
+Thorough testing is a fundamental part of our development process to ensure the functionality and stability of the code changes. Our testing requirements include:
+
+Example:
+- **Unit Test:**
+  - Testing Individual Components: Each code change should be accompanied by relevant unit tests that assess the functionality of individual components in isolation.
+- **Integration Tests:**
+  - Verifying Interoperability: Integration tests ensure the interoperability of various modules and components when integrated into the system.
+
+## Documentation
+
+In addition to updating documentation and having a conflict resolution plan, we ensure comprehensive practices for these essential aspects of code management:
+
+- **Documentation Updates:**
+  - Updated Information: Relevant documentation is updated to reflect changes introduced in the merged code, ensuring synchronization between code and documentation.
 
 Example:
 
-- Unit Tests: Testing individual components, e.g., testing a function in isolation.
-- Integration Tests: Verifying the interoperability of different modules when integrated.
-- End-to-End Tests: Evaluating the complete workflow to ensure requirements are met.
-
-## Documentation and Conflict Resolution
-
-Documentation updates accompany each merge to keep documentation synchronized with the codebase. A clear conflict resolution plan ensures effective communication and resolution strategies during the merging process.
-
-Example:
-
-- Documentation Updates: Include updated information in the project's README or relevant documentation files.
-- Conflict Resolution Plan: Establish a process for resolving conflicts, emphasizing communication and resolution strategies.
+- Documentation Updates: Include updated information in the project's README, relevant documentation files or diagrams and proper documentation for code.
