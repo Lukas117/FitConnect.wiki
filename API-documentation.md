@@ -270,7 +270,7 @@ json
 json
 
     {
-      "userId": "123",
+      "gameId": "123",
       "score": 15,
     }
 ```
