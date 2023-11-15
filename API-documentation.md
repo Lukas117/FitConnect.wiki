@@ -24,14 +24,24 @@ https://api.yourdomain.com/v1
 
 * Response:
 
+```
 json
-
-    {
-      "userId": "123",
-      "username": "john_doe",
-      "email": "john@example.com",
-      "createdAt": "2023-01-01T12:00:00Z"
-    }
+{
+  "userId": "123",
+  "firstName": "John",
+  "lastName": "Doe",
+  "username": "john_doe",
+  "email": "john@example.com",
+  "birthDate": "1990-01-01",
+  "passwordHash": "hashed_password_here",
+  "passwordSalt": "password_salt_here",
+  "createdAt": "2023-01-01T12:00:00Z",
+  "profilePic": "path/to/profile_picture.jpg",
+  "friendList": ["friend1", "friend2", "friend3"],
+  "friendRequests": ["request1", "request2"],
+  "sportList": ["sport1", "sport2", "sport3"]
+}
+```
 
 ### Create User
 
@@ -42,22 +52,37 @@ json
 * Request:
 ```
 json
-
 {
-  "username": "new_user",
-  "email": "new_user@example.com"
+  "firstName": "John",
+  "lastName": "Doe",
+  "username": "john_doe",
+  "email": "john@example.com",
+  "birthDate": "1990-01-01",
+  "passwordHash": "hashed_password_here",
+  "passwordSalt": "password_salt_here",
+  "profilePic": "path/to/profile_picture.jpg",
+  "friendList": ["friend1", "friend2", "friend3"],
+  "friendRequests": ["request1", "request2"],
+  "sportList": ["sport1", "sport2", "sport3"]
 }
 ```
 * Response:
 ```
 json
+{
+  "userId": "456",  // Newly assigned user ID
+  "firstName": "John",
+  "lastName": "Doe",
+  "username": "john_doe",
+  "email": "john@example.com",
+  "birthDate": "1990-01-01",
+  "createdAt": "2023-11-16T15:30:00Z",  // Timestamp of creation
+  "profilePic": "path/to/profile_picture.jpg",
+  "friendList": ["friend1", "friend2", "friend3"],
+  "friendRequests": ["request1", "request2"],
+  "sportList": ["sport1", "sport2", "sport3"]
+}
 
-    {
-      "userId": "456",
-      "username": "new_user",
-      "email": "new_user@example.com",
-      "createdAt": "2023-01-02T10:30:00Z"
-    }
 ```
 ## Event Microservice
 ### Get Event
@@ -73,13 +98,21 @@ json
 * Response:
 ```
 json
+{
+  "eventId": "789",
+  "eventName": "Basketball",
+  "location": "City Convention Center",
+  "date": "Ongoing",
+  "hostedName": "Sports Association",
+  "startDate": "2023-11-20T09:00:00Z",
+  "endDate": "2023-11-22T18:00:00Z",
+  "eventState": "Active",
+  "maximumPlayers": 50,
+  "hostId": "1234",
+  "playerList": ["player1", "player2", "player3"],
+  "facilityId": "5678"
+}
 
-    {
-      "eventId": "789",
-      "eventName": "Basketball",
-      "location": "City Convention Center",
-      "date": "Ongoing"
-    }
 ```
 ### Create Event
 
@@ -90,23 +123,38 @@ json
 * Request:
 ```
 json
-
 {
-  "eventName": "Free throws",
-  "location": "Gym basic",
-  "date": "Ongoing"
+  "eventName": "Basketball",
+  "location": "City Convention Center",
+  "date": "Ongoing",
+  "hostedName": "Sports Association",
+  "startDate": "2023-11-20T09:00:00Z",
+  "endDate": "2023-11-22T18:00:00Z",
+  "eventState": "Active",
+  "maximumPlayers": 50,
+  "hostId": "1234",
+  "playerList": ["player1", "player2", "player3"],
+  "facilityId": "5678"
 }
+
 ```
 * Response:
 ```
 json
-
-    {
-      "eventId": "987",
-      "eventName": "Free throws",
-      "location": "Gym basic",
-      "date": "Ongoing"
-    }
+{
+  "eventId": "789",
+  "eventName": "Basketball",
+  "location": "City Convention Center",
+  "date": "Ongoing",
+  "hostedName": "Sports Association",
+  "startDate": "2023-11-20T09:00:00Z",
+  "endDate": "2023-11-22T18:00:00Z",
+  "eventState": "Active",
+  "maximumPlayers": 50,
+  "hostId": "1234",
+  "playerList": ["player1", "player2", "player3"],
+  "facilityId": "5678"
+}
 ```
 ## Device Microservice
 ### Get Device
@@ -166,17 +214,18 @@ json
 
 * Parameters:
 
-   * mapId (string): ID of the map.
+   * facilityID (string): ID of the facility.
 
 * Response:
 ```
 json
+{
+  "facilityId": "456",
+  "facilityName": "Basketball court",
+  "latitude": 34.0522,
+  "longitude": -118.2437
+}
 
-    {
-      "mapId": "456",
-      "mapName": "City Map",
-      "scale": "1:10000"
-    }
 ```
 ## Score Microservice
 ### Get Score
@@ -202,11 +251,11 @@ json
 
 * Endpoint:
 
-   * PUT /scores/:userId
+   * PUT /scores/:gameId
 
 * Parameters:
 
-   * userId (string): ID of the user.
+   * gameID (string): ID of the game.
 
 * Request:
 ```
