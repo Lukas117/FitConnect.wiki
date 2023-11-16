@@ -4,12 +4,8 @@
 
 ### Quick Start
 
-- [Installation](link_to_installation_guide)
-- [Getting Started](link_to_getting_started_guide)
 
 ### Key Features
-
--
 
 ### Project Status
 
@@ -19,13 +15,13 @@ FitConnect is currently in development.
 
 Explore the documentation to learn more about FitConnect:
 
-- [User Guide](link_to_user_guide)
-- [API Reference](link_to_api_reference)
+
+- [API documentation](link_to_api_reference)
 
 
 ### License
 
-We aint have no license blame dos santos
+**We aint have no license blame dos santos***
 
 ---
 
