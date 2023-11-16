@@ -1,7 +1,7 @@
 # Svelte Code Style Guide
 ## 1. Indentation and Formatting
 
-* Use 4 spaces for indentation.
+* Use 2 spaces for indentation.
 * Keep lines under 80 characters.
 
 ## 2. Components
