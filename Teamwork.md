@@ -58,7 +58,7 @@ Link important resources that the team uses regularly for project work.
    
    [toggle](https://track.toggl.com/7779606/projects/197042648/tasks)   
    [notion page](https://www.notion.so/Sprint-1-58a3b004368d44f190d03bd7df2367e3)
-
+   [wiki](https://github.com/Lukas117/FitConnect/wiki)
 
 ## Conclusion
 
