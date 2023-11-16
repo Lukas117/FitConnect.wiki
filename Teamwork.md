@@ -50,11 +50,7 @@ Link important resources that the team uses regularly for project work.
 
 1. **Project Documentation:**
  
-
-2. **Shared Drive:**
-   - [Link to shared drive or file repository]
-
-3. **Collaboration Tools:**
+2. **Collaboration Tools:**
    
    [toggle](https://track.toggl.com/7779606/projects/197042648/tasks)   
 
