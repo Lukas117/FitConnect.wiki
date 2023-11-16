@@ -210,7 +210,7 @@ json
 
 * Endpoint:
 
-   * GET /maps/:mapId
+   * GET /maps/:facilityId
 
 * Parameters:
 
@@ -232,18 +232,18 @@ json
 
 * Endpoint:
 
-   * GET /scores/:userId
+   * GET /scores/:gameId
 
 * Parameters:
 
-   * userId (string): ID of the user.
+   * gameId( string): ID of the ga,e.
 
 * Response:
 ```
 json
 
     {
-      "userId": "123",
+      "gameId": "123",
       "score": 20
     }
 ```
