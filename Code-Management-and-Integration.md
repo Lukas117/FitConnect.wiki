@@ -27,7 +27,7 @@ We adhere to strict merge guidelines to ensure a smooth integration process and 
   - Completion of Features, Bug Fixes, or Milestones: Merges are triggered upon the completion of significant development milestones, features, or bug fixes. This ensures that changes are integrated into the codebase at logical points in the development process.
 
 - **Protected Branches:**
-  - Main and Production Branches: Critical branches such as `main` and `production` are protected to prevent unauthorized changes. This protection helps maintain the stability of the main codebase.
+  - Main and develop Branches: Critical branches such as `main` and `develop` are protected to prevent unauthorized changes. This protection helps maintain the stability of the main codebase.
 
 ## Code Integration Practices
 
