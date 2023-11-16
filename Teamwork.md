@@ -49,13 +49,15 @@ bullying the one and only dos santes
 Link important resources that the team uses regularly for project work.
 
 1. **Project Documentation:**
-   - [Link to project documentation or Wiki]
+ 
 
 2. **Shared Drive:**
    - [Link to shared drive or file repository]
 
 3. **Collaboration Tools:**
-   - [Link to collaboration tools - e.g., Google Workspace, Microsoft 365]
+   
+   [toggle](https://track.toggl.com/7779606/projects/197042648/tasks)   
+   [notion page](https://www.notion.so/Sprint-1-58a3b004368d44f190d03bd7df2367e3)
 
 
 ## Conclusion
