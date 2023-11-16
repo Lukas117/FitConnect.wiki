@@ -57,13 +57,15 @@ Link important resources that the team uses regularly for project work.
 3. **Collaboration Tools:**
    
    [toggle](https://track.toggl.com/7779606/projects/197042648/tasks)   
-   [notion page](https://www.notion.so/Sprint-1-58a3b004368d44f190d03bd7df2367e3)
+
+   [notion page](https://www.notion.so/Sprint-1-58a3b004368d44f190d03bd7df2367e3) 
+
    [wiki](https://github.com/Lukas117/FitConnect/wiki)
 
 ## Conclusion
 
 Thank you for taking the time to review our teamwork documentation. If you have any questions or need further assistance, please feel free to reach out to Dos Santos.
 
-[Include any additional information or resources relevant to the team.]
+we are all retarded 
 
 ---
