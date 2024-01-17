@@ -22,7 +22,7 @@ Explore the documentation to learn more about FitConnect:
 
 - [API documentation](https://github.com/Lukas117/FitConnect/wiki/API-documentation)
 - [Code style guide]()
-- [Team guidelines]()
+- [Team guidelines](https://github.com/Lukas117/FitConnect/wiki/Teamwork)
 - [Code integration]()
 
 
