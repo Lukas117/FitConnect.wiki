@@ -20,7 +20,9 @@ FitConnect is currently in development.
 Explore the documentation to learn more about FitConnect:
 
 
-- [API documentation](link_to_api_reference)
+- [API documentation](https://github.com/Lukas117/FitConnect/wiki/API-documentation)
+- [Code style guide} ()
+- []()
 
 
 ### License
