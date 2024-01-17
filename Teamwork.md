@@ -58,10 +58,6 @@ Link important resources that the team uses regularly for project work.
 
    [wiki](https://github.com/Lukas117/FitConnect/wiki)
 
-## Conclusion
 
-Thank you for taking the time to review our teamwork documentation. If you have any questions or need further assistance, please feel free to reach out to Dos Santos.
-
-we are all retarded 
 
 ---
