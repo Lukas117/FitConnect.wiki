@@ -1,4 +1,4 @@
-# API Documentation - DOS SANTOS FAN CLUB
+# API Documentation - Fitconnect
 
 ## Introduction
 
@@ -8,269 +8,286 @@ Welcome to the API documentation for FitConnect. This document provides informat
 
 All API requests should be made to the following base URL:
 
-https://api.yourdomain.com/v1 
+https://api.yourdomain.com/proxy/
 
 
-## User Microservice
-### Get User
+## API Gateway
 
-* Endpoint:
+This project makes use of a API gateway and all request should be routed through the gateway
 
-     -  GET /users/:userId
 
-* Parameters:
+### 1. User Microservice Proxy
 
-   *   userId (string): ID of the user.
+- **Description:** Proxy for the User Microservice.
+- **Base Route:** `/user`
+- **Target Microservice:** User Microservice
+- **Middleware:** Cross-Origin Resource Sharing (CORS)
+- **Proxy Configuration:** Forwards requests to the User Microservice.
 
-* Response:
+### 2. Event Microservice Proxy
 
-```
-json
-{
-  "userId": "123",
-  "firstName": "John",
-  "lastName": "Doe",
-  "username": "john_doe",
-  "email": "john@example.com",
-  "birthDate": "1990-01-01",
-  "passwordHash": "hashed_password_here",
-  "passwordSalt": "password_salt_here",
-  "createdAt": "2023-01-01T12:00:00Z",
-  "profilePic": "path/to/profile_picture.jpg",
-  "friendList": ["friend1", "friend2", "friend3"],
-  "friendRequests": ["request1", "request2"],
-  "sportList": ["sport1", "sport2", "sport3"]
-}
-```
+- **Description:** Proxy for the Event Microservice.
+- **Base Route:** `/event`
+- **Target Microservice:** Event Microservice
+- **Middleware:** Cross-Origin Resource Sharing (CORS)
+- **Proxy Configuration:** Forwards requests to the Event Microservice.
 
-### Create User
+### 3. Facility Microservice Proxy
 
-* Endpoint:
+- **Description:** Proxy for the Facility Microservice.
+- **Base Route:** `/facility`
+- **Target Microservice:** Facility Microservice
+- **Middleware:** Cross-Origin Resource Sharing (CORS)
+- **Proxy Configuration:** Forwards requests to the Facility Microservice.
 
-    * POST /users
+### 4. Sport Microservice Proxy
 
-* Request:
-```
-json
-{
-  "firstName": "John",
-  "lastName": "Doe",
-  "username": "john_doe",
-  "email": "john@example.com",
-  "birthDate": "1990-01-01",
-  "passwordHash": "hashed_password_here",
-  "passwordSalt": "password_salt_here",
-  "profilePic": "path/to/profile_picture.jpg",
-  "friendList": ["friend1", "friend2", "friend3"],
-  "friendRequests": ["request1", "request2"],
-  "sportList": ["sport1", "sport2", "sport3"]
-}
-```
-* Response:
-```
-json
-{
-  "userId": "456",  // Newly assigned user ID
-  "firstName": "John",
-  "lastName": "Doe",
-  "username": "john_doe",
-  "email": "john@example.com",
-  "birthDate": "1990-01-01",
-  "createdAt": "2023-11-16T15:30:00Z",  // Timestamp of creation
-  "profilePic": "path/to/profile_picture.jpg",
-  "friendList": ["friend1", "friend2", "friend3"],
-  "friendRequests": ["request1", "request2"],
-  "sportList": ["sport1", "sport2", "sport3"]
-}
+- **Description:** Proxy for the Sport Microservice.
+- **Base Route:** `/sport`
+- **Target Microservice:** Sport Microservice
+- **Middleware:** Cross-Origin Resource Sharing (CORS)
+- **Proxy Configuration:** Forwards requests to the Sport Microservice.
 
-```
-## Event Microservice
-### Get Event
+## User Microservice API
 
-* Endpoint:
+### 1. Check Authentication
 
-   * GET /events/:eventId
+- **Description:** Checks the authentication of the user using a JSON Web Token (JWT).
+- **Route:** `GET /check-auth`
+- **Middleware:** Requires authentication
+- **Controller Method:** `userController.getUserIdFromJWT`
+- **Response:**
+  - **Status 200 OK:** Returns a JSON object with a message indicating authorization and the user ID.
+  - **Status 401 Unauthorized:** If the JWT is invalid.
 
-* Parameters:
+### 2. Get User by ID
 
-   * eventId (string): ID of the event.
+- **Description:** Retrieves a user based on their ID.
+- **Route:** `GET /:id`
+- **Middleware:** Requires authentication
+- **Controller Method:** `userController.getUserFromId`
+- **Request Parameters:**
+  - `id` (string): User ID
+- **Response:**
+  - **Status 200 OK:** Returns a JSON object with user information.
+  - **Status 404 Not Found:** If the user with the specified ID is not found.
 
-* Response:
-```
-json
-{
-  "eventId": "789",
-  "eventName": "Basketball",
-  "location": "City Convention Center",
-  "date": "Ongoing",
-  "hostedName": "Sports Association",
-  "startDate": "2023-11-20T09:00:00Z",
-  "endDate": "2023-11-22T18:00:00Z",
-  "eventState": "Active",
-  "maximumPlayers": 50,
-  "hostId": "1234",
-  "playerList": ["player1", "player2", "player3"],
-  "facilityId": "5678"
-}
+### 3. User Login
 
-```
-### Create Event
+- **Description:** Handles user login.
+- **Route:** `POST /login`
+- **Controller Method:** `userController.login`
+- **Request Body:**
+  - `email` (string): User's email
+  - `password` (string): User's password
+- **Response:**
+  - **Status 200 OK:** Returns a JSON object with user information and a JWT.
+  - **Status 400 Bad Request:** If email or password is missing.
+  - **Status 404 Not Found:** If the email or password is not valid.
+  - **Status 500 Internal Server Error:** If there is an internal server error.
 
-* Endpoint:
+### 4. User Registration
 
-   * POST /events
+- **Description:** Handles the registration of a new user.
+- **Route:** `POST /register`
+- **Controller Method:** `userController.register`
+- **Request Body:**
+  - `name` (string): User's name
+  - `user_name` (string): User's username
+  - `birth_date` (string): User's birth date
+  - `email` (string): User's email
+  - `password_hash` (string): User's password hash
+- **Response:**
+  - **Status 200 OK:** Returns a JSON object with a JWT.
+  - **Status 400 Bad Request:** If any required fields are missing.
+  - **Status 500 Internal Server Error:** If there is an internal server error.
 
-* Request:
-```
-json
-{
-  "eventName": "Basketball",
-  "location": "City Convention Center",
-  "date": "Ongoing",
-  "hostedName": "Sports Association",
-  "startDate": "2023-11-20T09:00:00Z",
-  "endDate": "2023-11-22T18:00:00Z",
-  "eventState": "Active",
-  "maximumPlayers": 50,
-  "hostId": "1234",
-  "playerList": ["player1", "player2", "player3"],
-  "facilityId": "5678"
-}
+### 5. Add Sport List to User
 
-```
-* Response:
-```
-json
-{
-  "eventId": "789",
-  "eventName": "Basketball",
-  "location": "City Convention Center",
-  "date": "Ongoing",
-  "hostedName": "Sports Association",
-  "startDate": "2023-11-20T09:00:00Z",
-  "endDate": "2023-11-22T18:00:00Z",
-  "eventState": "Active",
-  "maximumPlayers": 50,
-  "hostId": "1234",
-  "playerList": ["player1", "player2", "player3"],
-  "facilityId": "5678"
-}
-```
-## Device Microservice
-### Get Device
+- **Description:** Adds a sport list to a user.
+- **Route:** `POST /addSports`
+- **Middleware:** Requires authentication
+- **Controller Method:** `userController.addSportList`
+- **Request Body:**
+  - `sport_list` (array): List of sports
+  - `email` (string): User's email
+- **Response:**
+  - **Status 201 Created:** Returns a JSON object with the updated sport list.
+  - **Status 400 Bad Request:** If sport list or email is missing.
+  - **Status 500 Internal Server Error:** If there is an internal server error.
 
-* Endpoint:
 
-   * GET /devices/:deviceId
+## Event Microservice API
 
-* Parameters:
+### 1. Get Event List
 
-   * deviceId (string): ID of the device.
+- **Description:** Retrieves a list of events.
+- **Route:** `GET /events`
+- **Controller Method:** `eventController.getEventList`
+- **Response:**
+  - **Status 200 OK**
+    - Returns a JSON array containing the list of events.
 
-* Response:
-```
-json
+### 2. Get Event by ID
 
-    {
-      "deviceId": "321",
-      "deviceName": "Sensor",
-      "manufacturer": "TechCo",
-      "serialNumber": "ABC123"
-    }
-```
-### Create Device
+- **Description:** Retrieves an event based on its ID.
+- **Route:** `GET /events/:eventId`
+- **Request Parameters:**
+  - `eventId` (string): Event ID
+- **Controller Method:** `eventController.getEventById`
+- **Response:**
+  - **Status 200 OK**
+    - Returns a JSON object with the details of the specified event.
+  - **Status 404 Not Found**
+    - If the event with the specified ID is not found.
 
-* Endpoint:
+### 3. Create Event
 
-   * POST /devices
+- **Description:** Creates a new event.
+- **Route:** `POST /events`
+- **Request Body:**
+  - Event details (refer to the controller method for required fields)
+- **Controller Method:** `eventController.createEvent`
+- **Response:**
+  - **Status 201 Created**
+    - Returns a JSON object with the details of the created event.
+  - **Status 400 Bad Request**
+    - If the request body is null.
 
-* Request:
-```
-json
+### 4. Update Event
 
-{
-  "deviceName": "Smartwatch",
-  "manufacturer": "GadgetCorp",
-  "serialNumber": "XYZ789"
-}
-``` 
-* Response:
-```
-json
+- **Description:** Updates an existing event.
+- **Route:** `PUT /events/:eventId`
+- **Request Parameters:**
+  - `eventId` (string): Event ID
+- **Request Body:**
+  - Updated event details (refer to the controller method for required fields)
+- **Controller Method:** `eventController.updateEvent`
+- **Response:**
+  - **Status 201 Created**
+    - Returns a JSON object with the details of the updated event.
+  - **Status 400 Bad Request**
+    - If the request body is null.
 
-    {
-      "deviceId": "654",
-      "deviceName": "Smartwatch",
-      "manufacturer": "GadgetCorp",
-      "serialNumber": "XYZ789"
-    }
-```
-## Map Microservice
-### Get Map
+### 5. Update Event Player List
 
-* Endpoint:
+- **Description:** Updates the player list for a specific event.
+- **Route:** `PATCH /events/:eventId`
+- **Request Parameters:**
+  - `eventId` (string): Event ID
+- **Request Body:**
+  - Updated player list (refer to the controller method for required fields)
+- **Controller Method:** `eventController.updateEventPlayerList`
+- **Response:**
+  - **Status 201 Created**
+    - Returns a JSON object with the details of the updated event player list.
+  - **Status 400 Bad Request**
+    - If the request body is null.
 
-   * GET /maps/:facilityId
 
-* Parameters:
 
-   * facilityID (string): ID of the facility.
+## Facility Microservice API
 
-* Response:
-```
-json
-{
-  "facilityId": "456",
-  "facilityName": "Basketball court",
-  "latitude": 34.0522,
-  "longitude": -118.2437
-}
+### 1. Get Facility List
 
-```
-## Score Microservice
-### Get Score
+- **Description:** Retrieves a list of facilities.
+- **Route:** `GET /facilities`
+- **Controller Method:** `facilityController.getFacilityList`
+- **Response:**
+  - **Status 200 OK**
+    - Returns a JSON array containing the list of facilities.
 
-* Endpoint:
+### 2. Get Facility by ID
 
-   * GET /scores/:gameId
+- **Description:** Retrieves a facility based on its ID.
+- **Route:** `GET /facilities/:facilityId`
+- **Request Parameters:**
+  - `facilityId` (string): Facility ID
+- **Controller Method:** `facilityController.getFacilityById`
+- **Response:**
+  - **Status 200 OK**
+    - Returns a JSON object with the details of the specified facility.
+  - **Status 404 Not Found**
+    - If the facility with the specified ID is not found.
 
-* Parameters:
+### 3. Create Facility
 
-   * gameId( string): ID of the ga,e.
+- **Description:** Creates a new facility.
+- **Route:** `POST /facilities`
+- **Request Body:**
+  - Facility details (refer to the controller method for required fields)
+- **Controller Method:** `facilityController.createFacility`
+- **Response:**
+  - **Status 201 Created**
+    - Returns a JSON object with the details of the created facility.
+  - **Status 400 Bad Request**
+    - If the request body is null.
 
-* Response:
-```
-json
+### 4. Update Facility
 
-    {
-      "gameId": "123",
-      "score": 20
-    }
-```
-### Update Score
+- **Description:** Updates an existing facility.
+- **Route:** `PUT /facilities/:facilityId`
+- **Request Parameters:**
+  - `facilityId` (string): Facility ID
+- **Request Body:**
+  - Updated facility details (refer to the controller method for required fields)
+- **Controller Method:** `facilityController.updateFacility`
+- **Response:**
+  - **Status 201 Created**
+    - Returns a JSON object with the details of the updated facility.
+  - **Status 400 Bad Request**
+    - If the request body is null.
 
-* Endpoint:
 
-   * PUT /scores/:gameId
 
-* Parameters:
+## Sport Microservice API
 
-   * gameID (string): ID of the game.
+### 1. Get Sport List
 
-* Request:
-```
-json
+- **Description:** Retrieves a list of sports.
+- **Route:** `GET /sports`
+- **Controller Method:** `sportController.getSportList`
+- **Response:**
+  - **Status 200 OK**
+    - Returns a JSON array containing the list of sports.
 
-{
-  "score": 15
-}
-```
-* Response:
-```
-json
+### 2. Get Sport by ID
 
-    {
-      "gameId": "123",
-      "score": 15,
-    }
-```
+- **Description:** Retrieves a sport based on its ID.
+- **Route:** `GET /sports/:sportId`
+- **Request Parameters:**
+  - `sportId` (string): Sport ID
+- **Controller Method:** `sportController.getSportById`
+- **Response:**
+  - **Status 200 OK**
+    - Returns a JSON object with the details of the specified sport.
+  - **Status 404 Not Found**
+    - If the sport with the specified ID is not found.
+
+### 3. Create Sport
+
+- **Description:** Creates a new sport.
+- **Route:** `POST /sports`
+- **Request Body:**
+  - Sport details (refer to the controller method for required fields)
+- **Controller Method:** `sportController.createSport`
+- **Response:**
+  - **Status 201 Created**
+    - Returns a JSON object with the details of the created sport.
+  - **Status 400 Bad Request**
+    - If the request body is null.
+
+### 4. Update Sport
+
+- **Description:** Updates an existing sport.
+- **Route:** `PUT /sports/:sportId`
+- **Request Parameters:**
+  - `sportId` (string): Sport ID
+- **Request Body:**
+  - Updated sport details (refer to the controller method for required fields)
+- **Controller Method:** `sportController.updateSport`
+- **Response:**
+  - **Status 201 Created**
+    - Returns a JSON object with the details of the updated sport.
+  - **Status 400 Bad Request**
+    - If the request body is null.
