@@ -38,10 +38,10 @@ To get started with FitConnect, follow these simple steps:
 
 ### Key Features
 
-- An interactive map
-- A login system
-- A profile page
+- An interactive map with facility
+- A login system and security system
 - An ability to add sensors
+- An ability to start matches and join matches
 
 ### Project Status
 
