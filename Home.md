@@ -2,14 +2,46 @@
 
 ## Welcome to FitConnect Wiki!
 
-### Quick Start
-clone the project then navigate to the backend to run the containers with docker compose up, after that you can move to the front end and npm install and run the command `npm run dev`
+### Quick Start Guide
+
+To get started with FitConnect, follow these simple steps:
+
+1. **Clone the Project:**
+   - Clone the FitConnect project to your local machine using the command:
+     ```bash
+     git clone https://github.com/Lukas117/FitConnect.git
+     ```
+
+2. **Run Backend Containers:**
+   - Navigate to the backend directory and run the containers using Docker Compose:
+     ```bash
+     cd FitConnect/backend
+     docker-compose up
+     ```
+
+3. **Set Up Frontend:**
+   - Move to the frontend directory:
+     ```bash
+     cd ../frontend
+     ```
+   - Install dependencies:
+     ```bash
+     npm install
+     ```
+   - Run the development server:
+     ```bash
+     npm run dev
+     ```
+
+4. **Access FitConnect:**
+   - Once the containers are running, and the frontend is set up, access FitConnect through your web browser at [http://localhost:3000](http://localhost:3000).
 
 ### Key Features
-An interactive map
-A login system
-A profile page
-An ability to add sensors
+
+- An interactive map
+- A login system
+- A profile page
+- An ability to add sensors
 
 ### Project Status
 
@@ -19,16 +51,14 @@ FitConnect is currently in development.
 
 Explore the documentation to learn more about FitConnect:
 
-
 - [API documentation](https://github.com/Lukas117/FitConnect/wiki/API-documentation)
 - [Code style guide](https://github.com/Lukas117/FitConnect/wiki/Code-style-guide)
 - [Team guidelines](https://github.com/Lukas117/FitConnect/wiki/Teamwork)
 - [Code integration and management](https://github.com/Lukas117/FitConnect/wiki/Code-Management-and-Integration)
 
-
 ### License
 
-**ISC***
+**ISC**
 
 ---
 
