@@ -34,7 +34,7 @@ To get started with FitConnect, follow these simple steps:
      ```
 
 4. **Access FitConnect:**
-   - Once the containers are running, and the frontend is set up, access FitConnect through your web browser at [http://localhost:3000](http://localhost:3000).
+   - Once the containers are running, and the frontend is set up, access FitConnect through your web browser at [http://localhost:5173](http://localhost:5173).
 
 ### Key Features
 
