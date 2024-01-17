@@ -3,9 +3,13 @@
 ## Welcome to FitConnect Wiki!
 
 ### Quick Start
-
+clone the project then navigate to the backend to run the containers with docker compose up, after that you can move to the front end and npm install and run the command `npm run dev`
 
 ### Key Features
+An interactive map
+A login system
+A profile page
+An ability to add sensors
 
 ### Project Status
 
@@ -21,7 +25,7 @@ Explore the documentation to learn more about FitConnect:
 
 ### License
 
-**We aint have no license blame dos santos***
+**nun***
 
 ---
 
